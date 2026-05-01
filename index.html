@@ -49,9 +49,25 @@ h2 {
     transform: scale(1.03);
 }
 
-img {
+/* VIDEO BOX FIX */
+.video-box {
     width: 100%;
+    height: 200px;
+    overflow: hidden;
     border-radius: 10px;
+    background: black;
+}
+
+.video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* Hover zoom */
+.video-box:hover video {
+    transform: scale(1.1);
 }
 
 /* Benefits */
@@ -61,7 +77,7 @@ img {
     margin-top: 8px;
 }
 
-/* Time box */
+/* Time */
 .time {
     background: #fbcfe8;
     padding: 8px;
@@ -69,13 +85,6 @@ img {
     margin-top: 10px;
     font-size: 13px;
 }
-
-iframe {
-    width: 100%;
-    height: 250px;
-    border-radius: 10px;
-}
-
 </style>
 
 </head>
@@ -93,11 +102,12 @@ iframe {
 
 <div class="grid">
 
+<!-- 1 -->
+
 <div class="card">
 <div class="video-box">
 <video class="vid" src="Videos/Butterfly Pose.mp4" autoplay muted loop playsinline></video>
-<!-- <video src="file:///C:/Users/R%20Kavya/Desktop/15%20mins%20daily%20yoga/Videos/Butterfly%20Pose.mp4" controls width="250" height="250"></video> -->
-<!-- <img src="https://source.unsplash.com/400x250/?butterfly-yoga"> -->
+</div>
 <h3>1. Butterfly Pose (Baddha Konasana)</h3>
 <div class="benefits">
 • Improves blood flow to ovaries<br>
@@ -106,11 +116,12 @@ iframe {
 <div class="time">⏱ 3 mins</div>
 </div>
 
+<!-- 2 -->
+
 <div class="card">
 <div class="video-box">
 <video class="vid" src="Videos/Cobra Pose.mp4" autoplay muted loop playsinline></video>
-<!-- <video src="file:///C:/Users/R%20Kavya/Desktop/15%20mins%20daily%20yoga/Videos/Cobra%20Pose.mp4" controls width="250" height="250"></video> -->
-<!-- <img src="https://source.unsplash.com/400x250/?cobra-yoga"> -->
+</div>
 <h3>2. Cobra Pose (Bhujangasana)</h3>
 <div class="benefits">
 • Stimulates abdominal organs<br>
@@ -119,11 +130,12 @@ iframe {
 <div class="time">⏱ 2 mins</div>
 </div>
 
+<!-- 3 -->
+
 <div class="card">
 <div class="video-box">
 <video class="vid" src="Videos/Child pose.mp4" autoplay muted loop playsinline></video>
-<!-- <video src="file:///C:/Users/R%20Kavya/Desktop/15%20mins%20daily%20yoga/Videos/Child%20pose.mp4" controls width="250" height="250"></video> -->
-<!-- <img src="https://source.unsplash.com/400x250/?child-pose-yoga"> -->
+</div>
 <h3>3. Child Pose (Balasana)</h3>
 <div class="benefits">
 • Reduces stress<br>
@@ -132,11 +144,12 @@ iframe {
 <div class="time">⏱ 3 mins</div>
 </div>
 
+<!-- 4 -->
+
 <div class="card">
 <div class="video-box">
 <video class="vid" src="Videos/Bridge Pose.mp4" autoplay muted loop playsinline></video>
-<!-- <video src="file:///C:/Users/R%20Kavya/Desktop/15%20mins%20daily%20yoga/Videos/Bridge%20Pose.mp4" controls width="250" height="250"></video> -->
-<!-- <img src="https://source.unsplash.com/400x250/?bridge-yoga"> -->
+</div>
 <h3>4. Bridge Pose (Setu Bandhasana)</h3>
 <div class="benefits">
 • Improves blood circulation<br>
@@ -145,11 +158,12 @@ iframe {
 <div class="time">⏱ 3 mins</div>
 </div>
 
+<!-- 5 -->
+
 <div class="card">
 <div class="video-box">
 <video class="vid" src="Videos/Cat Cow Pose.mp4" autoplay muted loop playsinline></video>
-<!-- <video src="file:///C:/Users/R%20Kavya/Desktop/15%20mins%20daily%20yoga/Videos/Cat%20Cow%20Pose.mp4" controls width="250" height="250"></video> -->
-<!-- <img src="https://source.unsplash.com/400x250/?cat-cow-yoga"> -->
+</div>
 <h3>5. Cat-Cow Pose</h3>
 <div class="benefits">
 • Improves flexibility<br>
@@ -160,8 +174,10 @@ iframe {
 
 </div>
 
+</div>
+
 <script>
-// 🔥 Smart controls toggle
+// Controls show on hover
 const videos = document.querySelectorAll(".vid");
 
 videos.forEach(video => {
@@ -174,15 +190,6 @@ videos.forEach(video => {
     });
 });
 </script>
-
-<!-- <h2>🎥 2-Min Quick Yoga Tutorial</h2>
-
-<div class="card">
-<iframe src="https://www.youtube.com/embed/v7AYKMP6rOE"
-title="Yoga Tutorial" frameborder="0" allowfullscreen></iframe>
-</div>
-
-</div> -->
 
 </body>
 </html>
