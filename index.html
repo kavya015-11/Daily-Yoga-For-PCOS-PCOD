@@ -160,6 +160,21 @@ iframe {
 
 </div>
 
+<script>
+// 🔥 Smart controls toggle
+const videos = document.querySelectorAll(".vid");
+
+videos.forEach(video => {
+    video.addEventListener("mouseenter", () => {
+        video.setAttribute("controls", "controls");
+    });
+
+    video.addEventListener("mouseleave", () => {
+        video.removeAttribute("controls");
+    });
+});
+</script>
+
 <!-- <h2>🎥 2-Min Quick Yoga Tutorial</h2>
 
 <div class="card">
